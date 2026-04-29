@@ -1,0 +1,143 @@
+/* ---------- Reset & Typography ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: 'Inter', sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+body {
+    padding: 1rem;
+    max-width: 1200px;
+    margin: auto;
+    transition: background .3s, color .3s;
+}
+
+h1,
+h2 {
+    font-weight: 600;
+    margin-bottom: .5rem;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+/* ---------- Light / Dark Theme ---------- */
+body.light {
+    background: #fafafa;
+    color: #222;
+}
+
+body.dark {
+    background: #1e1e2f;
+    color: #eee;
+}
+
+body.light header,
+body.dark header {
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .1);
+}
+
+body.dark header {
+    background: #2b2b3a;
+}
+
+/* ---------- Header ---------- */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: .8rem 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+#themeToggle {
+    font-size: 1.2rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* ---------- Gauges ---------- */
+.gauges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.gauge {
+    width: 150px;
+    height: 150px;
+    position: relative;
+}
+
+/* ---------- Stats Table ---------- */
+.stats table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: .5rem;
+}
+
+.stats th,
+.stats td {
+    padding: .4rem .6rem;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+.stats tbody tr:nth-child(even) {
+    background: rgba(0, 0, 0, .05);
+}
+
+/* ---------- Charts ---------- */
+.charts canvas {
+    max-width: 100%;
+    margin-top: 1rem;
+}
+
+.single-charts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .8rem;
+    justify-content: center;
+}
+
+.single-charts canvas {
+    width: 300px;
+    height: 200px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: .9rem;
+}
+
+/* ---------- Color Palette ---------- */
+:root {
+    --temp: #3b82f6;
+    /* biru */
+    --hum: #10b981;
+    /* hijau */
+    --vol: #8b5cf6;
+    /* ungu */
+    --level: #f59e0b;
+    /* oranye */
+    --debit: #ef4444;
+    /* merah */
+}

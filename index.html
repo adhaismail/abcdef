@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANDAL – Dashboard Monitoring</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Chart.js (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0"></script>
+    <!-- Chart.js Gauge plugin -->
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-chart-gauge@2.0.0"></script>
+</head>
+
+<body class="light">
+    <header>
+        <h1>ANDAL Dashboard</h1>
+        <button id="themeToggle">🌙</button>
+    </header>
+
+    <section class="gauges">
+        <div class="gauge" id="gTemp"></div>
+        <div class="gauge" id="gHum"></div>
+        <div class="gauge" id="gVol"></div>
+        <div class="gauge" id="gLevel"></div>
+        <div class="gauge" id="gDebit"></div>
+    </section>
+
+    <section class="stats">
+        <h2>Statistik hari ini (<span id="dateToday"></span>)</h2>
+        <table id="statsTable">
+            <thead>
+                <tr>
+                    <th>Parameter</th>
+                    <th>Min</th>
+                    <th>Max</th>
+                    <th>Avg</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </section>
+
+    <section class="charts">
+        <h2>Riwayat data hari ini</h2>
+        <canvas id="chartAll"></canvas>
+        <div class="single-charts">
+            <canvas id="chartTemp"></canvas>
+            <canvas id="chartHum"></canvas>
+            <canvas id="chartVol"></canvas>
+            <canvas id="chartLevel"></canvas>
+            <canvas id="chartDebit"></canvas>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 ANDAL – Data diambil dari Google Sheets</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
